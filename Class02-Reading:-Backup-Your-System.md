@@ -3,3 +3,5 @@ System Restore is a built in Windows program that allows you to restore Windows 
 System Restore usually takes around 10-30 minutes. According to the article, Windows will make restore points at common milestones automatically, such as right before a major patch or installation. However, you can also make restore points manually. Windows also allows you to undo a System Restore, so that you can restore your computer back from a previous Restore Point to a more recent Restore Point.
 
 Windows also helps you try to figure out what is wrong. In the System Restore program, there is an option to scan for affected drivers and programs. If you’re unsure what is causing problems with your computer, this could be a good place to start. You can also run the System Restore program from the command line, which the article said could be useful if you are running System Restore from Safe Mode. You can do this by typing rstrui.exe into the command prompt.
+
+https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131
