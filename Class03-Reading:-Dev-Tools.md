@@ -3,4 +3,5 @@ Github managed by a Version Control System (VCS) called Git. Git can be used fro
 VS Code stands for Visual Studio Code. It is a source code editor. VS Code is available for Mac, Windows, and Linux. There are new updates to VS Code every month. You can install different themes in the extension marketplace. There are also extensions for languages, which help you write your code by doing things such as autofilling. The file explorer shows you the directory that VS Code is using to put its files into. You can create new files directly from VS Code. You can use an integrated terminal in VS Code to run your code.
 
 https://docs.github.com/en/github/getting-started-with-github
+
 https://code.visualstudio.com/docs
