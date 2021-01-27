@@ -1,3 +1,5 @@
 The IT staff are responsible for keeping systems up and running for the company and the customers. The help desk employees are the face of the IT staff, and so it is vital that they have strong soft skills. The help desk is the first level of support for the customer. Their role is to try to keep problems on the lowest level (find solutions themselves) and leave the customer with a positive image of the company. Help desk employees need to have good problem solving skills, because their whole job revolves around solving problems. As a compliment, they must also have superb communication skills in order to identify the problem the customer is having.
 
 "Hard skills can often get you an interview while soft skills can get you the job." Hard skills are skills such as technical expertise, problem solving, and troubleshooting. Soft skills consist of communication skills, social abilities, and personal characteristics such as attitude. It is important to have both for your career.
+
+LEFT OFF AT "HARD SKILLS"
