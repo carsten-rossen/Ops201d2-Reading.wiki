@@ -1,0 +1,1 @@
+The IT staff are responsible for keeping systems up and running for the company and the customers. The help desk employees are the face of the IT staff, and so it is vital that they have strong soft skills.
