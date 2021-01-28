@@ -1,0 +1,1 @@
+This reading is about problem solving techniques. The first step is understanding the problem. The article recommends understanding the problem so well that you could duplicate it. Problems have many symptoms, and it is important to keep track and document all of these symptoms when you start the troubleshooting process. 
