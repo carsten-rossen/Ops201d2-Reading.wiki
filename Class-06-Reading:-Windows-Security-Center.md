@@ -1,1 +1,3 @@
 The Windows Defender Security Center is the white shield icon at the bottom right of the screen. It was designed to display all of the Windows security settings in one place, and can even launch any third party anti virus programs that you have installed. WSC also gives a complete overview of your recently installed drivers and updates. You can also refresh or restore Windows from this location, or use the Open Troubleshooter button to have the computer tell you what it thinks is wrong. From WSC you can also find network and firewall information. Lastly, WSC can be used to set family settings and restrictions.
+
+https://www.thewindowsclub.com/windows-defender-security-center 
