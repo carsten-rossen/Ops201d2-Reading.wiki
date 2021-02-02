@@ -1,1 +1,3 @@
-Powershell is a command line interface made by Microsoft for scripting, among other tasks. While other languages are primarily used for _making_ things, Powershell is used for _doing_ things.
+PowerShell is a command line interface made by Microsoft for scripting, among other tasks. While other languages are primarily used for _making_ things, PowerShell is used for _doing_ things. PowerShell works with objects, and is available on basically every major platform.
+
+Most hacking attempts these days are automated scripts rather than malware. Hackers can use PowerShell to run malicious code from the computer's memory so that the computer doesn't detect any malware. Around 15 percent of all cyber attacks last year were social engineering attacks on targeted employees. Malicious PowerShell usage has grown 600 percent last year. These attacks are difficult to detect because they use your computer's own software. This type of attack is called "living off the land".
