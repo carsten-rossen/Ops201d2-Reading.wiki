@@ -1,0 +1,1 @@
+Powershell is a command line interface made by Microsoft for scripting, among other tasks. While other languages are primarily used for _making_ things, Powershell is used for _doing_ things.
