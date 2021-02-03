@@ -1,1 +1,1 @@
-The Windows Registry stores configuration settings for Windows and other programs. The Windows Registry has different settings for each user on the computer.
+The Windows Registry stores configuration settings for Windows and other programs. The Windows Registry has different settings for each user on the computer. The system-wide settings are stored under this path: C:\Windows\System32\Config\ and the user-specific settings are stored under this path: C:\Windows\Users\Name in a NTUSER.dat file.
