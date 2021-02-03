@@ -3,3 +3,7 @@ The Windows Registry stores configuration settings for Windows and other program
 The Windows Registry is useful because the computer's programs can use it to store all their settings in the same place. Not all programs store all of their settings in the Windows Registry, and some don't store any. Windows has included a Registry Editor in their OS. This allows you to view and change the settings that are stored in the registry. You can tweak the registry settings, which is referred to as "hacking the registry" or "registry hacks". Hacking the registry can be dangerous. It is always recommended that, before undergoing any registry hacks, you back up the registry.
 
 To open the registry, type regedit.exe into the Windows search bar. From there, follow the instructions of the registry hack that you're following to navigate the Registry Editor. Hit okay when you are done. You may need to reboot. You can also edit the registry using .reg files, which are text files. When you run these files, they make their specified changes to the registry. You can create your own .reg files.
+
+The rest of the article contains links and descriptions of various registry hacks.
+
+https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/ 
