@@ -1,0 +1,1 @@
+The Windows Registry stores configuration settings for Windows and other programs. The Windows Registry has different settings for each user on the computer.
