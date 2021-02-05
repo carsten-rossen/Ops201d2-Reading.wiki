@@ -1,0 +1,1 @@
+Veeam is a free tool for backing up virtual machines. Veeam can do things such as create a backup of a running VM, make a recovery of an entire VM, and migrate a VM between hosts.
