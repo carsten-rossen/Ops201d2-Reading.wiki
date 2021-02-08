@@ -1,1 +1,1 @@
-SSD failures are very difficult to detect. SSDs can have bad blocks, which are units of memory that don't function properly. The best thing to do in this scenario is to run software that can detect problems within the SSD.
+SSD failures are very difficult to detect. SSDs can have bad blocks, which are units of memory that don't function properly. The best thing to do in this scenario is to run software that can detect problems within the SSD. It is always important to back up your data before trying any solutions.
