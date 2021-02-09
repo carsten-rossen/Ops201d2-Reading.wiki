@@ -1,1 +1,3 @@
-pfSense can turn an old computer into a router and firewall, and it's free. It includes many features that are only found in expensive commercial routers.
+pfSense can turn an old computer into a router and firewall, and it's free. It includes many features that are only found in expensive commercial routers. pfSense can also run on embedded devices. To run pfSense on your computer, you need at least two network cards installed. pfSense offers commercial support, but you need to pay for it. There is also a rather large support community online.
+
+https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform
