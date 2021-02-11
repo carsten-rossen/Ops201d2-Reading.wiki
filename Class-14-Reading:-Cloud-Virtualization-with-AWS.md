@@ -1,8 +1,12 @@
 EC2 stands for Elastic Compute Cloud, which is an AWS, and it provides a virtualized computer infrastructure. AMI stands for 'Amazon Machine Image'. AMI is responsible for creating virtual machines on demand inside the EC2. IaaS stands for 'Infrastructure as a Service'. EC2 would not exist without virtualization. “In summary, cloud computing leverages virtualization technology to achieve the goal of providing computing resources as a utility.” (Zhang, Cheng, and Boutaba, 2010).
 
-Elastic means that you can increase or decrease the servers used for an application according to the demands of that application. The proper name for these servers are Amazon EC2 instances. Instances are pay as you go.
+Elastic means that you can increase or decrease the servers used for an application according to the demands of that application. The proper name for these servers are Amazon EC2 instances. Instances are pay as you go. This video shows how to set up and instance on EC2.
+
+The New York Times article is about Google's research into what makes up a great team. Basically, they found that great teams aren't built around efficiency, they are built around their relationships with each other. People in great teams feel wanted and listened to. Members of great teams feel comfortable sharing their ideas without judgement.
 
 
 https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/
 
 https://content.aws.training/wbt/corsev/en/m2/4.4.1/story_html5.html?endpoint=https%3a%2f%2flrs.aws.training%2fTCAPI%2f&auth=Basic%20OjYzYzUyNzExLWZkNzItNGFlZS1iMjdhLWFmYWFjYzZhYTk3ZA%3d%3d&actor=%7b%22objectType%22%3a%22Agent%22%2c%22name%22%3a%5b%22rGBASR70kEmlFpBPLI4Ehw2%22%5d%2c%22mbox%22%3a%5b%22mailto%3alms-user-rGBASR70kEmlFpBPLI4Ehw2%40amazon.com%22%5d%7d&registration=86eb0eb7-2e67-4981-8cac-956c8286c349&activity_id=http%3a%2f%2f6EmHJiPN4CD_course_id&grouping=http%3a%2f%2f6EmHJiPN4CD_course_id&content_token=1a601adc-2144-421b-b8d6-d7b681e090ba&content_endpoint=https%3a%2f%2flrs.aws.training%2fTCAPI%2fcontent%2f&externalRegistration=CompletionThresholdPercent%7c100!InstanceId%7c0!PackageId%7ccorsev_en_m2_4.4.1!RegistrationTimestampTicks%7c16130559484287657!SaveCompletion%7c1!TranscriptId%7cFKe4g2euckmV3qmjhGVbkg2!UserId%7crGBASR70kEmlFpBPLI4Ehw2&externalConfiguration=&width=988&height=724&left=402&top=0&width=988&height=724&left=402&top=0&tincan=true
+
+https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html
