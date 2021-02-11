@@ -1,0 +1,1 @@
+EC2 stands for Elastic Compute Cloud, which is an AWS, and it provides a virtualized computer infrastructure. AMI stands for 'Amazon Machine Image'. AMI is responsible for creating virtual machines on demand inside the EC2.
