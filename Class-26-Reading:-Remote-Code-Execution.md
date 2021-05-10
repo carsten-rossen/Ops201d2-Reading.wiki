@@ -11,3 +11,9 @@ https://www.toolbox.com/it-security/vulnerability-management/articles/cyber-thre
   * evaluate the best tools for any given sec issue
   * audit your sec systems
   * help deliver cybersecurity awareness training
+
+
+https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks
+
+* PowerShell is an effective resource for hackers because it is hard to trace, it exists on every Windows computer, and it is powerful (it even has power in its name)
+* fileless threat: when an attacker runs a PowerShell attack without generating any file first (the script is ran directly in PowerShell)
